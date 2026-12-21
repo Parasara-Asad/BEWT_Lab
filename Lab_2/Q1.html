@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Q1</title>
+  </head>
+  <body>
+    <script>
+      marks = 10;
+      function abc() {
+        var marks = 20;
+        if (true) {
+          let marks = 30;
+          document.write("Inside block A = " + marks + "<br/>");
+        }
+        document.write("Inside function A = " + marks + "<br/>");
+      }
+
+      abc();
+      document.write("Outside function A = " + marks);
+    </script>
+  </body>
+</html>
